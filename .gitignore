@@ -1,0 +1,22 @@
+# Snakemake
+.snakemake/
+*.snakemake.log
+
+# Results / outputs
+results/
+logs/
+
+# ROOT
+*.root
+*.png
+*.pdf
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.DS_Store
+EOF
